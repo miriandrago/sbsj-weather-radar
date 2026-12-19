@@ -4,3 +4,11 @@ scipy==1.17.0
 matplotlib==3.10.8
 netCDF4==1.7.6
 jupyterlab>=4.2,<5
+pytest
+
+
+
+
+
+
+
