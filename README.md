@@ -23,7 +23,7 @@ The March case illustrates the failure mode in the January numbers — the filte
 
 ## January 2020
 
-In January 2020 there were 27 hours with a thunderstorm report; 23 had a proximity signal and 4 had none. Across January 2020, the filter reduced signals without a matching thunderstorm report from **84 to 72**: it removed 12 of 84 such signals (about 14%). It also removed 1 of 23 signals with a matching report (about 4%). With only 23 confirmed signals in a single month, losing one does not support a rate claim. The 107 signals (84 + 23) come from the 447 classifiable hours (744 − 297); of 744 hours in January 2020, 297 were indeterminate, about 40% of the month: those hours could not be classified because the radar file was missing or had no interpretable pixel values within the 20 km circle, not because there was no echo. These hourly comparisons cannot establish false alarm rates or warning lead times.
+In January 2020 there were 27 hours with a thunderstorm report; 23 had a proximity signal and 4 had none. Those 4 hours had no proximity signal at all, independently of the motion filter — the filter can only remove signals, so it can only worsen that count — and they were not investigated case by case in this study. Across January 2020, the filter reduced signals without a matching thunderstorm report from **84 to 72**: it removed 12 of 84 such signals (about 14%). It also removed 1 of 23 signals with a matching report (about 4%). With only 23 confirmed signals in a single month, losing one does not support a rate claim. The 107 signals (84 + 23) come from the 447 classifiable hours (744 − 297); of 744 hours in January 2020, 297 were indeterminate, about 40% of the month: those hours could not be classified because the radar file was missing or had no interpretable pixel values within the 20 km circle, not because there was no echo. These hourly comparisons cannot establish false alarm rates or warning lead times.
 
 ## Method
 
@@ -35,8 +35,9 @@ In January 2020 there were 27 hours with a thunderstorm report; 23 had a proximi
 - Radius: 20 km around the SBSJ reference point
 - Timing: for a surface report at hour T, the proximity rule uses the nominal radar scan at T−30 minutes and the motion test also uses T−40 minutes
 - Motion: measured between two consecutive scans 10 minutes apart
+- Minimum approach: 1 km (the centroid is computed from pixel positions, so this criterion is not limited to whole-pixel steps)
 
-These thresholds are exploratory choices.
+These thresholds, including the 1 km minimum approach, are exploratory choices.
 
 [Explore the Python notebook](SBSJ_radar.ipynb) · [Data sources and processing](data/README.md)
 
